@@ -40,6 +40,10 @@
     "emoji": "😘"
   },
   {
+    "name": "Race",
+    "emoji": "✊🏽"
+  },
+  {
     "name": "Education",
     "emoji": "🏫"
   },
@@ -52,8 +56,48 @@
     "emoji": "🎬"
   },
   {
+    "name": "Shakespeare",
+    "emoji": "🪶"
+  },
+  {
+    "name": "Classics",
+    "emoji": "🏛️"
+  },
+  {
+    "name": "Fantasy",
+    "emoji": "🐉"
+  },
+  {
+    "name": "Historical Fiction",
+    "emoji": "🏰"
+  },
+  {
+    "name": "Humor",
+    "emoji": "😂"
+  },
+  {
+    "name": "Mystery",
+    "emoji": "🕵️"
+  },
+  {
+    "name": "Science Fiction",
+    "emoji": "🛸"
+  },
+  {
+    "name": "Horror",
+    "emoji": "👻"
+  },
+  {
+    "name": "Miscellaneous",
+    "emoji": "🗂️"
+  },
+  {
     "name": "Health",
     "emoji": "👩‍⚕️"
+  },
+  {
+    "name": "Design",
+    "emoji": "🎨"
   },
   {
     "name": "Travel",
